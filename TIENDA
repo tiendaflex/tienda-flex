@@ -1,0 +1,140 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+header {
+  background: #111;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: #222;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+.productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.producto {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 220px;
+}
+
+.producto a {
+  display: block;
+  margin-top: 8px;
+  text-align: center;
+  background: #25D366;
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.producto a:last-child {
+  background: #0072c6;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: white;
+}
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda Importados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Tienda Importados</h1>
+  <p>Tecnología · Perfumes · Relojes · Ropa</p>
+</header>
+
+<nav>
+  <a href="#tecnologia">Tecnología</a>
+  <a href="#perfumes">Perfumes</a>
+  <a href="#relojes">Relojes</a>
+  <a href="#ropa">Ropa</a>
+</nav>
+
+<section id="tecnologia">
+  <h2>Tecnología</h2>
+  <div class="productos">
+    <div class="producto">
+      <h3>Auriculares Bluetooth</h3>
+      <p>$50 USD</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola!%20Quiero%20los%20auriculares">WhatsApp</a>
+      <a href="mailto:tucorreo@email.com?subject=Pedido%20Auriculares">Email</a>
+    </div>
+  </div>
+</section>
+
+<section id="perfumes">
+  <h2>Perfumes</h2>
+  <div class="productos">
+    <div class="producto">
+      <h3>Perfume Importado 100ml</h3>
+      <p>$70 USD</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola!%20Quiero%20el%20perfume">WhatsApp</a>
+      <a href="mailto:tucorreo@email.com?subject=Pedido%20Perfume">Email</a>
+    </div>
+  </div>
+</section>
+
+<section id="relojes">
+  <h2>Relojes</h2>
+  <div class="productos">
+    <div class="producto">
+      <h3>Reloj Elegante</h3>
+      <p>$90 USD</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola!%20Quiero%20el%20reloj">WhatsApp</a>
+      <a href="mailto:tucorreo@email.com?subject=Pedido%20Reloj">Email</a>
+    </div>
+  </div>
+</section>
+
+<section id="ropa">
+  <h2>Ropa Importada</h2>
+  <div class="productos">
+    <div class="producto">
+      <h3>Buzo Importado</h3>
+      <p>$60 USD</p>
+      <a href="https://wa.me/549XXXXXXXXXX?text=Hola!%20Quiero%20el%20buzo">WhatsApp</a>
+      <a href="mailto:tucorreo@email.com?subject=Pedido%20Buzo">Email</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Tienda Importados</p>
+</footer>
+
+</body>
+</html>
